@@ -4,7 +4,7 @@
 
 LeadProof audits sales calls against company regulations and project declarations, identifies potential violations, and provides evidence-backed findings for the Head of Sales (HoS) to review.
 
-Instead of relying on random call sampling or keyword matching alone, LeadProof uses Gemini to extract structured facts from conversations and deterministic Python rules to verify evidence and evaluate compliance.
+Instead of relying on random call sampling or keyword matching alone, LeadProof uses AI (Gemini) to extract structured facts from conversations and deterministic Python rules to verify evidence and evaluate compliance.
 
 > **Core principle:** AI extracts the facts. Python verifies the evidence and applies the rules. Humans approve the actions.
 
